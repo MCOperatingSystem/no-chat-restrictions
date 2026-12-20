@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "nochatrestrictions_mcos",
+	"version": "${version}",
+	"name": "No Chat Restrictions (MC OS)",
+	"description": "Unlocks multiplayer, Realms and chat when Mojang's account settings block them.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/no-chat-restrictions"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["net.kinggregv.nochatrestrictions.NoChatRestrictions"],
+		"modmenu": ["net.kinggregv.nochatrestrictions.compat.ModMenuIntegration"]
+	},
+	"mixins": [
+		{"config": "nochatrestrictions.mixins.json", "environment": "client"}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	},
+	"conflicts": {
+		"nochatrestrictions": "*"
+	}
+}

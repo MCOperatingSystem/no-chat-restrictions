@@ -1,0 +1,6 @@
+{
+	"nochatrestrictions.title": "No Chat Restrictions",
+	"nochatrestrictions.option.multiplayer": "Unlock Multiplayer and Realms",
+	"nochatrestrictions.option.chat": "Unlock chat",
+	"nochatrestrictions.explain": "Mojang can switch off the Multiplayer button, Realms and chat for an account through its account settings. This mod turns them back on. Chat you hide yourself in Chat Settings stays hidden."
+}
