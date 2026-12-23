@@ -15,7 +15,7 @@
 		"modmenu": ["net.kinggregv.nochatrestrictions.compat.ModMenuIntegration"]
 	},
 	"mixins": [
-		{"config": "nochatrestrictions.mixins.json", "environment": "client"}
+		{"config": "nochatrestrictions_mcos.mixins.json", "environment": "client"}
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
